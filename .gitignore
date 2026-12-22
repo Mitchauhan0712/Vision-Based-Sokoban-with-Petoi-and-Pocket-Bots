@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Videos are too large for GitHub (run.mp4 is 157 MB; the limit is 100 MB)
+*.mp4
+
+# Third-party flashing tools (avr-gcc, avrdude, Zadig, Midnight Make downloads; ~200 MB).
+# tools/START_HERE.txt and tools/SOURCES.txt say where to get them.
+pocketbot/Assignment3_Sokoban_Runtime/Assignment3_Sokoban_Runtime/tools/*/

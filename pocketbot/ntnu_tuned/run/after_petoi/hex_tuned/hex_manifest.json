@@ -1,0 +1,15 @@
+{
+  "format": "pocketbot-isp-v2",
+  "run_id": "F611EA24",
+  "firmware_sha256": "de72e560a21b0a2c33f92566581571ac827800982328b9ed471ea1cebc823afe",
+  "plan_sha256": "33d0f02495183094650c73b1f0998d45581181c6e8ddf52dcac3b60a2b741653",
+  "robots": [
+    {
+      "robot_id": 4,
+      "file": "PocketBot_4.hex",
+      "sha256": "8427ac4986f5f6ccc98b80f1e6f33e9220ca8cc180ed46ee20ce8078779e1846",
+      "flash_bytes": 15894,
+      "steps": 7
+    }
+  ]
+}

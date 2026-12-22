@@ -1,0 +1,475 @@
+{
+  "format": "pocketbot-sokoban-plan-v2",
+  "coordinate_system": "bottom-left-y-up",
+  "board": {
+    "coordinate_system": "bottom-left-y-up",
+    "cols": 5,
+    "rows": 4,
+    "walls": [],
+    "goals": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "cups": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "robots": [
+      {
+        "id": 4,
+        "pos": [
+          2,
+          1
+        ],
+        "heading": "S"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "step": 1,
+      "robot_id": 4,
+      "from": [
+        2,
+        1
+      ],
+      "to": [
+        2,
+        2
+      ],
+      "heading": "N",
+      "kind": "move",
+      "command": "U"
+    },
+    {
+      "step": 2,
+      "robot_id": 4,
+      "from": [
+        2,
+        2
+      ],
+      "to": [
+        2,
+        3
+      ],
+      "heading": "N",
+      "kind": "move",
+      "command": "F"
+    },
+    {
+      "step": 3,
+      "robot_id": 4,
+      "from": [
+        2,
+        3
+      ],
+      "to": [
+        1,
+        3
+      ],
+      "heading": "W",
+      "kind": "move",
+      "command": "L"
+    },
+    {
+      "step": 4,
+      "robot_id": 4,
+      "from": [
+        1,
+        3
+      ],
+      "to": [
+        1,
+        2
+      ],
+      "heading": "S",
+      "kind": "push",
+      "command": "l",
+      "cup_from": [
+        1,
+        2
+      ],
+      "cup_to": [
+        1,
+        1
+      ]
+    },
+    {
+      "step": 5,
+      "robot_id": 4,
+      "from": [
+        1,
+        2
+      ],
+      "to": [
+        1,
+        1
+      ],
+      "heading": "S",
+      "kind": "push",
+      "command": "f",
+      "cup_from": [
+        1,
+        1
+      ],
+      "cup_to": [
+        1,
+        0
+      ]
+    },
+    {
+      "step": 6,
+      "robot_id": 4,
+      "from": [
+        1,
+        1
+      ],
+      "to": [
+        1,
+        2
+      ],
+      "heading": "N",
+      "kind": "move",
+      "command": "U"
+    },
+    {
+      "step": 7,
+      "robot_id": 4,
+      "from": [
+        1,
+        2
+      ],
+      "to": [
+        0,
+        2
+      ],
+      "heading": "W",
+      "kind": "move",
+      "command": "L"
+    },
+    {
+      "step": 8,
+      "robot_id": 4,
+      "from": [
+        0,
+        2
+      ],
+      "to": [
+        0,
+        1
+      ],
+      "heading": "S",
+      "kind": "push",
+      "command": "l",
+      "cup_from": [
+        0,
+        1
+      ],
+      "cup_to": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 9,
+      "robot_id": 4,
+      "from": [
+        0,
+        1
+      ],
+      "to": [
+        1,
+        1
+      ],
+      "heading": "E",
+      "kind": "move",
+      "command": "L"
+    },
+    {
+      "step": 10,
+      "robot_id": 4,
+      "from": [
+        1,
+        1
+      ],
+      "to": [
+        2,
+        1
+      ],
+      "heading": "E",
+      "kind": "move",
+      "command": "F"
+    },
+    {
+      "step": 11,
+      "robot_id": 4,
+      "from": [
+        2,
+        1
+      ],
+      "to": [
+        2,
+        0
+      ],
+      "heading": "S",
+      "kind": "move",
+      "command": "R"
+    },
+    {
+      "step": 12,
+      "robot_id": 4,
+      "from": [
+        2,
+        0
+      ],
+      "to": [
+        3,
+        0
+      ],
+      "heading": "E",
+      "kind": "move",
+      "command": "L"
+    },
+    {
+      "step": 13,
+      "robot_id": 4,
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        4,
+        0
+      ],
+      "heading": "E",
+      "kind": "move",
+      "command": "F"
+    },
+    {
+      "step": 14,
+      "robot_id": 4,
+      "from": [
+        4,
+        0
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "heading": "N",
+      "kind": "move",
+      "command": "L"
+    },
+    {
+      "step": 15,
+      "robot_id": 4,
+      "from": [
+        4,
+        1
+      ],
+      "to": [
+        3,
+        1
+      ],
+      "heading": "W",
+      "kind": "push",
+      "command": "l",
+      "cup_from": [
+        3,
+        1
+      ],
+      "cup_to": [
+        2,
+        1
+      ]
+    },
+    {
+      "step": 16,
+      "robot_id": 4,
+      "from": [
+        3,
+        1
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "heading": "E",
+      "kind": "move",
+      "command": "U"
+    },
+    {
+      "step": 17,
+      "robot_id": 4,
+      "from": [
+        4,
+        1
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "heading": "N",
+      "kind": "move",
+      "command": "L"
+    },
+    {
+      "step": 18,
+      "robot_id": 4,
+      "from": [
+        4,
+        2
+      ],
+      "to": [
+        4,
+        3
+      ],
+      "heading": "N",
+      "kind": "move",
+      "command": "F"
+    },
+    {
+      "step": 19,
+      "robot_id": 4,
+      "from": [
+        4,
+        3
+      ],
+      "to": [
+        3,
+        3
+      ],
+      "heading": "W",
+      "kind": "move",
+      "command": "L"
+    },
+    {
+      "step": 20,
+      "robot_id": 4,
+      "from": [
+        3,
+        3
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "heading": "S",
+      "kind": "push",
+      "command": "l",
+      "cup_from": [
+        3,
+        2
+      ],
+      "cup_to": [
+        3,
+        1
+      ]
+    },
+    {
+      "step": 21,
+      "robot_id": 4,
+      "from": [
+        3,
+        2
+      ],
+      "to": [
+        3,
+        1
+      ],
+      "heading": "S",
+      "kind": "push",
+      "command": "f",
+      "cup_from": [
+        3,
+        1
+      ],
+      "cup_to": [
+        3,
+        0
+      ]
+    },
+    {
+      "step": 22,
+      "robot_id": 4,
+      "from": [
+        3,
+        1
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "heading": "N",
+      "kind": "move",
+      "command": "U"
+    },
+    {
+      "step": 23,
+      "robot_id": 4,
+      "from": [
+        3,
+        2
+      ],
+      "to": [
+        2,
+        2
+      ],
+      "heading": "W",
+      "kind": "move",
+      "command": "L"
+    },
+    {
+      "step": 24,
+      "robot_id": 4,
+      "from": [
+        2,
+        2
+      ],
+      "to": [
+        2,
+        1
+      ],
+      "heading": "S",
+      "kind": "push",
+      "command": "l",
+      "cup_from": [
+        2,
+        1
+      ],
+      "cup_to": [
+        2,
+        0
+      ]
+    }
+  ],
+  "states_expanded": 50
+}

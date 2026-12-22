@@ -1,0 +1,15 @@
+
+
+Processing -U flash:w:PocketBot_4.hex:i
+Reading 15920 bytes for flash from input file PocketBot_4.hex
+Writing 15920 bytes to flash
+Writing | ################################################## | 100% 6.66s
+Reading | ################################################## | 100% 5.92s
+15920 bytes of flash verified
+
+Processing -U flash:v:PocketBot_4.hex:i
+Verifying 15920 bytes of flash against input file PocketBot_4.hex
+Reading | ################################################## | 100% 5.86s
+15920 bytes of flash verified
+
+Avrdude done.  Thank you.

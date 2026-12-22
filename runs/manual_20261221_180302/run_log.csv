@@ -1,0 +1,93 @@
+t,phase,x,y,heading,replans,note
+53.44,APPROACH,-1.911,2.292,0.1,0,start
+53.47,APPROACH,-1.911,2.292,0.1,0,arm ready: releasing the manual arm angles (i) and folding the claw to the standing posture (kbalance)
+58.16,GRIP,-2.148,2.275,359.7,0,start
+58.19,GRIP,-2.148,2.275,359.7,0,attempt 1: grip point 1.99 (the set value 1.99 +0.00)
+59.8,GRIP,-2.148,2.274,359.6,0,"4.15 ahead (wanted 1.91 - 2.07), -0.20 sideways -> walk on (about 3 moves to go)"
+61.94,GRIP,-2.148,2.275,359.6,0,"UNUSUAL: 'walk on' turned +0 deg and moved +0.00 / +0.00 cells (expected -2 deg, +1.39): a foot caught (paper edge?), pushed, or a command was lost. Not learned"
+61.95,GRIP,-2.148,2.275,359.6,0,"4.14 ahead (wanted 1.91 - 2.07), -0.20 sideways -> walk on (about 3 moves to go)"
+64.56,GRIP,-2.063,2.282,1.5,0,"'walk on' does this every time (+2 deg, +0.08 cells): this robot moves differently -> learned"
+64.67,GRIP,-2.063,2.282,1.5,0,"4.05 ahead (wanted 1.91 - 2.07), -0.33 sideways -> walk far (about 3 moves to go)"
+67.11,GRIP,-1.372,2.568,319.0,0,"UNUSUAL: 'walk far' turned -43 deg and moved +0.70 / +0.27 cells (expected -5 deg, +1.91): a foot caught (paper edge?), pushed, or a command was lost. Not learned"
+67.12,GRIP,-1.372,2.568,319.0,0,"off the lane (2.92 ahead (wanted 1.91 - 2.07), +1.83 sideways): driving to a free lane again"
+70.05,GRIP,-1.372,2.567,318.9,0,route: right (about 2 moves to go)
+72.88,GRIP,-1.228,2.284,359.2,0,"3.23 ahead (wanted 1.91 - 2.07), -0.20 sideways -> long crawl (about 3 moves to go)"
+75.38,GRIP,-0.952,2.354,342.5,0,"UNUSUAL: 'long crawl' turned -17 deg and moved +0.28 / +0.07 cells (expected -1 deg, +0.62): a foot caught (paper edge?), pushed, or a command was lost. Not learned"
+75.38,GRIP,-0.952,2.354,342.5,0,"2.91 ahead (wanted 1.91 - 2.07), +0.58 sideways -> right (about 3 moves to go)"
+77.34,GRIP,-0.883,2.167,1.8,0,"2.87 ahead (wanted 1.91 - 2.07), -0.22 sideways -> walk (about 3 moves to go)"
+79.23,GRIP,-0.026,2.124,358.6,0,"claw lined up with the cylinder after 3 small moves: 2.02 ahead (wanted 1.91 - 2.07), -0.03 sideways"
+79.96,GRIP,-0.026,2.124,358.6,0,"claw lined up with the cylinder after 0 small moves: 2.02 ahead (wanted 1.91 - 2.07), -0.03 sideways"
+79.96,GRIP,-0.026,2.124,358.6,0,standing still for 0.3 s before the grip ...
+80.7,GRIP,-0.026,2.123,358.6,0,kpickF: petoi_io waited 0.1 s; the program waits until 8 s so that the skill is finished
+93.97,GRIP,-1.556,2.301,350.3,0,grip attempt 1/4: the cylinder is 0.07 cells from the claw after backing up: held
+93.97,GRIP,-1.556,2.301,350.3,0,"LEARNED the grip point from 5 successful grip(s) + the first measurement: reach 1.99, sideways -0.07 (saved in geometry.json)"
+93.97,PARK,-1.556,2.301,350.3,0,start
+95.59,PARK,-1.533,2.289,351.1,0,"OK: PARKED outside the box, holding the cylinder. Press p, then click where it has to be put down."
+99.93,CARRY,-1.613,2.295,350.7,0,start
+102.38,PLACE,-1.613,2.294,350.8,0,start
+103.06,PLACE,-1.613,2.295,350.8,0,"2.63 ahead (wanted 1.97 - 2.13), +0.15 sideways -> walk on (about 2 moves to go)"
+105.79,PLACE,-0.594,2.117,328.4,0,"UNUSUAL: 'walk on' turned -22 deg and moved +1.03 / -0.01 cells (expected +0 deg, +0.56): a foot caught (paper edge?), pushed, or a command was lost. Not learned"
+105.8,PLACE,-0.594,2.117,328.4,0,"off the lane (1.42 ahead (wanted 1.97 - 2.13), +0.75 sideways): driving to a free lane again"
+108.8,PLACE,-0.594,2.117,328.4,0,route: back (about 19 moves to go)
+110.27,PLACE,-0.722,2.224,329.5,0,route: back (about 10 moves to go)
+111.78,PLACE,-0.93,2.234,328.3,0,route: right mid (about 12 moves to go)
+113.23,PLACE,-1.047,2.142,340.2,0,route: back far (about 3 moves to go)
+115.16,PLACE,-1.903,2.455,337.1,0,route: right mid (about 2 moves to go)
+117.11,PLACE,-1.995,2.359,351.2,0,"3.01 ahead (wanted 1.97 - 2.13), +0.12 sideways -> walk (about 3 moves to go)"
+118.96,PLACE,-1.156,2.149,350.9,0,"2.15 ahead (wanted 1.97 - 2.13), +0.22 sideways -> small right (about 1 moves to go)"
+121.09,PLACE,-1.165,2.099,356.4,0,"2.17 ahead (wanted 1.97 - 2.13), +0.05 sideways -> tiny right (about 1 moves to go)"
+123.15,PLACE,-1.157,2.062,359.4,0,"2.16 ahead (wanted 1.97 - 2.13), -0.02 sideways -> crawl (about 1 moves to go)"
+125.59,PLACE,-1.065,1.992,1.0,0,"claw lined up with the target after 4 small moves: 2.06 ahead (wanted 1.97 - 2.13), -0.01 sideways"
+126.16,PLACE,-1.065,1.992,1.0,0,"claw lined up with the target after 0 small moves: 2.06 ahead (wanted 1.97 - 2.13), -0.01 sideways"
+126.47,PLACE,-1.065,1.992,1.0,0,"put-down: kpickF in reverse - bow, lower the arm, open the claw once, lift it out, close it high up"
+126.47,PLACE,-1.065,1.992,1.0,0,mirror put-down: petoi_io waited 0.0 s; the program waits until 6 s so that the skill is finished
+133.03,RETREAT,-1.065,1.992,1.0,0,start
+134.89,RETREAT,-1.195,1.986,0.6,0,"the cylinder lies at (1.01,1.97); watching it while backing away"
+134.9,RETREAT,-1.195,1.986,0.6,0,mirror put-down landed 2.07 ahead / -0.06 sideways of the Petoi -> LEARNED put-down point 2.04 / -0.04 from 10 landing(s) (geometry.json)
+143.1,PARK,-1.87,1.944,357.0,0,start
+144.19,VERIFY,-1.87,1.944,357.1,0,start
+146.66,VERIFY,-1.87,1.944,357.0,0,"the cylinder lies at (1.01,1.97); the target was (1.00,2.00): 0.03 cells off"
+146.66,VERIFY,-1.87,1.944,357.0,0,after parking the cylinder lies 2.07 ahead / -0.06 sideways of the put-down pose
+146.72,VERIFY,-1.87,1.944,357.0,0,OK: cylinder #4 stands 0.03 cells = 0.3 cm from the crossing you clicked
+148.59,APPROACH,-1.85,1.943,357.3,0,start
+148.62,APPROACH,-1.85,1.943,357.3,0,arm ready: releasing the manual arm angles (i) and folding the claw to the standing posture (kbalance)
+153.83,APPROACH,-1.781,1.939,357.6,0,route: left (about 11 moves to go)
+156.11,APPROACH,-1.954,2.063,325.3,0,route: left (about 9 moves to go)
+158.33,APPROACH,-2.052,2.268,293.7,0,route: walk far (about 8 moves to go)
+160.51,APPROACH,-1.467,0.771,289.2,0,route: walk far (about 6 moves to go)
+162.7,APPROACH,-0.86,-0.971,291.6,0,route: right (about 4 moves to go)
+164.79,APPROACH,-0.958,-1.124,325.0,0,route: right (about 3 moves to go)
+166.85,APPROACH,-0.897,-1.306,355.8,0,route: right (about 1 moves to go)
+168.91,APPROACH,-0.634,-1.374,27.2,0,route: right bit (about 1 moves to go)
+170.51,GRIP,-0.491,-1.475,48.3,0,start
+170.54,GRIP,-0.491,-1.475,48.3,0,attempt 1: grip point 1.99 (the set value 1.99 +0.00)
+172.22,GRIP,-0.49,-1.476,48.3,0,"4.92 ahead (wanted 1.91 - 2.07), -0.24 sideways -> walk far (about 4 moves to go)"
+174.66,GRIP,0.874,-0.212,40.6,0,"3.05 ahead (wanted 1.91 - 2.07), +0.34 sideways -> small right (about 4 moves to go)"
+176.23,GRIP,1.007,-0.222,47.7,0,"2.98 ahead (wanted 1.91 - 2.07), +0.07 sideways -> walk (about 3 moves to go)"
+178.08,GRIP,1.51,0.289,47.4,0,"2.27 ahead (wanted 1.91 - 2.07), +0.11 sideways -> crawl (about 2 moves to go)"
+180.58,GRIP,1.674,0.334,48.5,0,"2.13 ahead (wanted 1.91 - 2.07), +0.16 sideways -> small right (about 1 moves to go)"
+182.77,GRIP,1.796,0.364,57.3,0,"claw lined up with the cylinder after 5 small moves: 2.02 ahead (wanted 1.91 - 2.07), -0.08 sideways"
+183.46,GRIP,1.796,0.364,57.3,0,"claw lined up with the cylinder after 0 small moves: 2.02 ahead (wanted 1.91 - 2.07), -0.08 sideways"
+183.86,GRIP,1.796,0.364,57.3,0,kpickF: petoi_io waited 0.1 s; the program waits until 8 s so that the skill is finished
+197.1,GRIP,0.757,-0.778,46.0,0,grip attempt 1/4: the cylinder is 0.15 cells from the claw after backing up: held
+197.12,GRIP,0.757,-0.778,46.0,0,"LEARNED the grip point from 6 successful grip(s) + the first measurement: reach 2.00, sideways -0.08 (saved in geometry.json)"
+197.12,PARK,0.757,-0.778,46.0,0,start
+199.1,PARK,0.737,-0.8,45.8,0,route: back (about 1 moves to go)
+200.64,PARK,0.643,-1.025,45.4,0,"OK: PARKED outside the box, holding the cylinder. Press p, then click where it has to be put down."
+204.39,CARRY,0.645,-1.027,45.6,0,start
+206.85,PLACE,0.645,-1.027,45.6,0,start
+207.59,PLACE,0.646,-1.027,45.6,0,"4.51 ahead (wanted 1.96 - 2.12), -0.24 sideways -> walk far (about 3 moves to go)"
+210.13,PLACE,1.907,0.156,40.0,0,"2.79 ahead (wanted 1.96 - 2.12), +0.11 sideways -> long crawl (about 2 moves to go)"
+212.6,PLACE,2.516,0.577,44.0,0,"claw lined up with the target after 2 small moves: 2.06 ahead (wanted 1.96 - 2.12), +0.02 sideways"
+213.15,PLACE,2.515,0.578,44.0,0,"claw lined up with the target after 0 small moves: 2.06 ahead (wanted 1.96 - 2.12), +0.03 sideways"
+213.46,PLACE,2.515,0.578,44.0,0,"put-down: kpickF in reverse - bow, lower the arm, open the claw once, lift it out, close it high up"
+213.46,PLACE,2.515,0.578,44.0,0,mirror put-down: petoi_io waited 0.0 s; the program waits until 6 s so that the skill is finished
+220.03,RETREAT,2.515,0.578,44.0,0,start
+221.88,RETREAT,2.41,0.519,42.0,0,"the cylinder lies at (4.04,2.02); watching it while backing away"
+221.89,RETREAT,2.41,0.519,42.0,0,mirror put-down landed 2.10 ahead / -0.02 sideways of the Petoi -> LEARNED put-down point 2.04 / -0.05 from 10 landing(s) (geometry.json)
+229.96,PARK,1.787,-0.133,38.3,0,start
+230.97,PARK,1.787,-0.132,38.2,0,route: back far (about 1 moves to go)
+233.21,VERIFY,0.967,-0.856,36.7,0,start
+235.67,VERIFY,0.967,-0.856,36.6,0,"the cylinder lies at (4.04,2.02); the target was (4.00,2.00): 0.04 cells off"
+235.67,VERIFY,0.967,-0.856,36.6,0,after parking the cylinder lies 2.10 ahead / -0.02 sideways of the put-down pose
+235.73,VERIFY,0.967,-0.856,36.6,0,OK: cylinder #3 stands 0.04 cells = 0.4 cm from the crossing you clicked

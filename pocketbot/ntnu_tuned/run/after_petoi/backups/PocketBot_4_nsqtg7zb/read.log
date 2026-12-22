@@ -1,0 +1,13 @@
+
+
+Processing -U flash:r:original_flash.hex:i
+Reading flash memory ...
+Reading | ################################################## | 100% 11.51s
+Writing 15922 bytes to output file original_flash.hex
+
+Processing -U eeprom:r:original_eeprom.hex:i
+Reading eeprom memory ...
+Reading | ################################################## | 100% 0.42s
+Writing 1024 bytes to output file original_eeprom.hex
+
+Avrdude done.  Thank you.

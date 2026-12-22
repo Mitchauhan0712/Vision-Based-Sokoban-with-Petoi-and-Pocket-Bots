@@ -1,0 +1,15 @@
+
+
+Processing -U flash:r:original_flash.hex:i
+Reading flash memory ...
+Reading | ##############------------------------------------ | 28% 3.73s
+Error: unable to receive from USB
+Error: unable to receive from USB
+Writing 15920 bytes to output file original_flash.hex
+
+Processing -U eeprom:r:original_eeprom.hex:i
+Reading eeprom memory ...
+Reading | ################################################## | 100% 0.59s
+Writing 1024 bytes to output file original_eeprom.hex
+
+Avrdude done.  Thank you.

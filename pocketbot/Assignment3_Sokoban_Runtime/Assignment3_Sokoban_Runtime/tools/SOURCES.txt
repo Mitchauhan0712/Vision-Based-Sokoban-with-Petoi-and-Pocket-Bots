@@ -1,0 +1,27 @@
+Official downloads, obtained 2026-12-17.
+The hashes below describe the original downloaded archives/installers BEFORE extraction.
+AVRDUDE's SHA-256 also matched the publisher's GitHub release listing.
+Other SHA-256 values record the downloaded bytes, not independent signature verification.
+
+AVR 8-Bit GNU Toolchain, Windows 3.7.0.1796, x86_64:
+https://ww1.microchip.com/downloads/aemDocuments/documents/DEV/ProductDocuments/SoftwareTools/avr8-gnu-toolchain-3.7.0.1796-win32.any.x86_64.zip
+SHA-256 4aba6af3334ddf10718a53a1a09c22ddebdd7741fdbad982104b14a1bb11553f
+
+AVRDUDE 8.3 Windows MinGW x64:
+https://github.com/avrdudes/avrdude/releases/download/v8.3/avrdude-v8.3-windows_mingw-x64.zip
+SHA-256 7c42381a307ec9870a240bbefcb9b2499e90643256a766fe35baa4a6c558d994
+Source: https://github.com/avrdudes/avrdude/tree/v8.3
+
+Zadig 2.9:
+https://github.com/pbatard/libwdi/releases/download/v1.5.1/zadig-2.9.exe
+SHA-256 4ecaa95df3da3621486a043aef8b3050b8bafe7c901402871e816229ef82039b
+Source: https://github.com/pbatard/libwdi/tree/v1.5.1
+
+Microchip Studio 7.0.2594 WEB installer:
+https://ww1.microchip.com/downloads/aemDocuments/documents/DEV/ProductDocuments/SoftwareTools/as-installer-7.0.2594-web.exe
+SHA-256 bd98e452f417b03919ce232385d4d5022e1fcea9f57de86fafe934c53c117c24
+
+Pocket Bot source, snapshot 186966fadc93cacb1bf85c08eda7ef4729779fdb:
+https://codeload.github.com/midnightmake/pocket-bot-downloads/zip/refs/heads/main
+SHA-256 f9f2378823885c41a8299bf91da865e15e9cc0d9c4107aa13d910089e487fd64
+Source: https://github.com/midnightmake/pocket-bot-downloads

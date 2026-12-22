@@ -1,0 +1,17 @@
+
+
+Processing -U flash:w:PocketBot_4.hex:i
+Reading 15922 bytes for flash from input file PocketBot_4.hex
+Writing 15922 bytes to flash
+Writing | ##########---------------------------------------- | 20% 1.69s
+Error: unable to receive from USB
+Error: unable to receive from USB
+Reading | ################################################## | 100% 5.73s
+15922 bytes of flash verified
+
+Processing -U flash:v:PocketBot_4.hex:i
+Verifying 15922 bytes of flash against input file PocketBot_4.hex
+Reading | ################################################## | 100% 5.92s
+15922 bytes of flash verified
+
+Avrdude done.  Thank you.

@@ -1,0 +1,14 @@
+{
+  "cols": 5,
+  "rows": 4,
+  "cap_colors": [
+    "blue"
+  ],
+  "cap_tag_ids": [],
+  "marker_dictionary": "Auto",
+  "marker_heading_offsets": {},
+  "max_node_distance": 0.3,
+  "stable_frames": 5,
+  "cap_detection": "auto",
+  "coordinate_system": "bottom-left-y-up"
+}

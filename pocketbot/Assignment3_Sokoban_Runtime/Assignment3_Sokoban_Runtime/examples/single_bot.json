@@ -1,0 +1,27 @@
+{
+  "cols": 5,
+  "rows": 4,
+  "cups": [
+    [
+      2,
+      2
+    ]
+  ],
+  "goals": [
+    [
+      2,
+      3
+    ]
+  ],
+  "robots": [
+    {
+      "id": 1,
+      "pos": [
+        1,
+        0
+      ],
+      "heading": "E"
+    }
+  ],
+  "coordinate_system": "bottom-left-y-up"
+}

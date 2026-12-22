@@ -1,0 +1,9 @@
+{
+ "marker_k": 0.1,
+ "note": "height of the Petoi's marker / height of the camera. Seen 10 % too far from the point under the lens. Measured from 15 put-downs, 18-19 Dec. Set 0 to switch off.",
+ "ground_px": [
+  946,
+  558
+ ],
+ "ground_note": "21 Dec 2026 17:55: from 7 leaning cylinders (953,546) and from the earlier lens position in the new view (939,571)"
+}

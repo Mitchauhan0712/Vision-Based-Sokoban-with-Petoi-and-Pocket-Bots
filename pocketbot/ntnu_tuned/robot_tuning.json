@@ -1,0 +1,11 @@
+{
+  "4": {
+    "TURN_LEFT_MS": 850,
+    "TURN_RIGHT_MS": 700,
+    "note": "21 Dec 2026, camera: with 1000 ms it turned right about 124 deg (20 turns) and left about 108 deg (4 turns)",
+    "PUSH_FORWARD_PERCENT": 35,
+    "PUSH_REVERSE_PERCENT": 36,
+    "note_push": "21 Dec 2026, camera: with 50/50 the robot drove 0.7-0.77 cell and the cap ended about 0.18 cell behind the goal",
+    "note_right": "730 ms gave about 95 deg on film"
+  }
+}

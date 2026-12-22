@@ -1,0 +1,14 @@
+AVRDUDE failed:
+Processing -U flash:w:PocketBot_4.hex:i
+Reading 15694 bytes for flash from input file PocketBot_4.hex
+Writing 15694 bytes to flash
+Writing | ################################################## | 100% 6.92s
+Reading | ###############################################--- | 94% 5.78s
+Error: unable to receive from USB
+Error: unable to receive from USB
+  device 0x5e != input 0x90 at addr 0x3a7e (error)
+  showing no further verification errors (increase verbosity for more)
+  2 bytes do not match caused by 9 bit errors of which 4 set and 5 cleared on device
+Error: flash verification mismatch
+
+Avrdude done.  Thank you.

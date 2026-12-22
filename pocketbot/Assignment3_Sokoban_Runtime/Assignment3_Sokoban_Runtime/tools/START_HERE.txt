@@ -1,0 +1,24 @@
+Pocket Bot Windows Tools — extracted portable tools and original vendor files
+Unzip PocketBot_Windows_Tools.zip into Assignment3_Sokoban_Runtime (the same folder
+as photo_solver.py). The tools folder is detected automatically.
+
+1. AVR-GCC 3.7.0 (gcc 7.3) and AVRDUDE 8.3: portable, no installation or PATH changes required.
+2. Official Pocket Bot source: pocket-bot-downloads-main.
+3. Zadig: installers/zadig-2.9.exe. For a verified original/compatible AVRISP mkII,
+   connect the programmer, open Zadig, Options -> List All Devices, select
+   AVRISP mkII ONLY, then install WinUSB if needed. Do not change other USB drivers.
+   Consult the teacher before replacing a working driver. Do not change the driver
+   if the teacher uses Microchip Studio's own driver instead of AVRDUDE.
+4. Microchip Studio web installer: optional, in installers. The portable compiler
+   is enough for Export HEX; Studio is not required. The installer will download
+   components on your Windows computer; no installation is performed automatically.
+5. Follow the manufacturer's ISP safety instructions; the robot must be powered
+   for programming. Restrain it with wheels clear of the surface. Confirm physical
+   robot ID before each upload. The software reads chip signature and stock low
+   fuse, backs up flash and EEPROM, then writes and verifies flash only.
+   The operator must confirm the teacher permits replacing firmware.
+   No fuses and lock bits are changed. A chip erase may erase EEPROM.
+
+Official source links and download hashes: SOURCES.txt
+Official setup: https://www.midnightmake.com/pages/mmp-setup
+Official programming: https://www.midnightmake.com/pages/using-the-mmp
